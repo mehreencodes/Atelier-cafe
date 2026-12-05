@@ -1,45 +1,51 @@
-# Atelier Café
+# Atelier Café ☕
 
-A UI-focused website for a specialty café, built to show how a small business
-site can be both beautiful and genuinely useful.
+**A UI-focused website for a specialty café**
 
-**Live demo: https://atelier-cafe-kohl.vercel.app/**
+[![LIVE DEMO](https://img.shields.io/badge/LIVE_DEMO-df259c?style=for-the-badge&logo=vercel&logoColor=white)](https://atelier-cafe-kohl.vercel.app/)
+[![CODE](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehreencodes/Atelier-cafe)
+[![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=react&logoColor=df259c)](add-your-portfolio-link)
 
-![Atelier Café hero](docs/screenshots/hero.png)
+---
 
-## Highlights
+## 🎯 About the Project
 
-- **Live open status** from the café's own timezone, with hours, address and phone in the hero
-- **A menu you can explore**: Drinks / Food tabs, expanding cards, keyboard navigation and dietary notes
-- **Site search**: press `/` or `Ctrl + K` to find any drink, dish or bean
-- **Scroll-driven "From bean to cup"** section that tells the coffee ritual as you scroll
-- **Beans shop**: choose grind, bag size and quantity, then order through a pre-filled WhatsApp message
-- **Reviews**, a real **Google Map** and a **sticky mobile action bar** (Call, Directions, WhatsApp)
+Atelier Café is a concept website built to show how a small business site can be beautiful **and** genuinely useful. I treated the UI like a real client brief: every section has a job, and nothing is there only as decoration.
 
-## Screenshots
+---
 
-| Menu | Beans | Visit |
-| --- | --- | --- |
-| ![Menu](docs/screenshots/menu.png) | ![Beans](docs/screenshots/beans.png) | ![Visit](docs/screenshots/visit.png) |
+## ✨ Highlights
 
-## Design decisions
+- 🟢 **Live open status** with hours, address and phone right in the hero
+- 🍽️ **A menu you explore:** Drinks / Food tabs, expanding cards, keyboard navigation
+- 🔍 **Site search:** press `/` or `Ctrl + K` to find any drink, dish or bean
+- ☕ **"From bean to cup"** scroll story: grind, pull, pour, the room
+- 🛍️ **Beans shop:** choose grind, size and quantity, then order via a pre-filled WhatsApp message
+- ⭐ **Reviews**, a real **Google Map** and a **sticky mobile bar** (Call, Directions, WhatsApp)
 
-- **Typography first:** Fraunces for headlines, DM Sans for body text.
-- **Palette:** espresso, crema and paper tones, with sage used sparingly.
-- **Every section has a job:** nothing is there only as decoration.
-- **Mobile first:** responsive from 320px, with a sticky action bar on phones.
+---
 
-## Built with
+## 🎨 Design Decisions
 
-React · JavaScript · Tailwind CSS v4 · Vite · Lucide icons. No backend.
+- **Typography first:** Fraunces for headlines, DM Sans for body text
+- **Palette:** espresso, crema and paper tones, with sage used sparingly
+- **Mobile first:** responsive from 320px
+- **Purposeful UI:** if it doesn't help a customer do something, it doesn't belong
 
-## Quality
+---
 
-- **Accessibility:** skip link, keyboard-friendly widgets, visible focus styles, labelled controls (Lighthouse 97)
-- **Best practices:** 100 · **SEO:** 100 (meta tags, Open Graph, `CafeOrCoffeeShop` structured data)
-- **Performance:** WebP hero images, one image per screen size, lazy-loaded media
+## 🛠️ Tech Stack
 
-## Getting started
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+No backend. Icons by Lucide.
+
+---
+
+## 🚀 Getting Started
 
 ```bash
 git clone https://github.com/mehreencodes/Atelier-cafe.git
@@ -48,7 +54,9 @@ npm install
 npm run dev
 ```
 
-## Project structure
+---
+
+## 📁 Project Structure
 
 ```
 src/
@@ -57,17 +65,18 @@ src/
   utils/        opening hours and contact helpers
 ```
 
-## Notes
+---
 
-Business details (address, phone, prices, reviews) are sample data for a
-concept project. Edit them in `src/data/`.
+## 📝 Notes
 
-## Credits
+Business details (address, phone, prices, reviews) are sample data for a concept project. Edit them in `src/data/`.
 
-Photography from free-to-use stock libraries. Replace the credit below with
-your actual sources, for example: Unsplash and Pexels contributors.
+---
 
-## Author
+## 👩‍💻 Author
 
-**Mehreen Khalid** · React.js & Full Stack Web Developer
-[GitHub](https://github.com/mehreencodes) · [LinkedIn](add-your-link)
+**Mehreen Khalid** · React.js & Website Developer
+📍 Jhelum, Punjab, Pakistan
+
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](add-your-linkedin)
+[![EMAIL](https://img.shields.io/badge/EMAIL-df259c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email)
