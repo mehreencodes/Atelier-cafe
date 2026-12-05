@@ -78,5 +78,5 @@ Business details (address, phone, prices, reviews) are sample data for a concept
 **Mehreen Khalid** · React.js & Website Developer
 📍 Jhelum, Punjab, Pakistan
 
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](add-your-linkedin)
-[![EMAIL](https://img.shields.io/badge/EMAIL-df259c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehreenkhaliddev/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bm%2Ftcf4egSm%2BCZXwxejawPQ%3D%3D)
+[![EMAIL](https://img.shields.io/badge/EMAIL-df259c?style=for-the-badge&logo=gmail&logoColor=white)](mailto: webdevhub67@gmail.com)
