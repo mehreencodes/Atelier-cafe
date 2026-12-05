@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #EFEBE4;
+  --color-stone: #DDD5C9;
+  --color-ink: #17110E;
+  --color-mocha: #7A5640;
+  --color-crema: #D2B08A;
+  --color-sage: #9AAA88;
+
+  --font-display: "Fraunces", serif;
+  --font-serif: "Fraunces", serif;
+  --font-body: "DM Sans", sans-serif;
+    --radius-card: 2rem;
+  --ease-smooth: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper text-ink font-body antialiased;
+  }
+  ::selection {
+    @apply bg-mocha text-paper;
+  }
+    html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply overflow-x-clip;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+@keyframes ring {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fade-up {
+  animation: fade-up 800ms var(--ease-smooth) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up {
+    animation: none;
+  }
+}
+  :focus-visible {
+    outline: 2px solid var(--color-crema);
+    outline-offset: 3px;
+  }
+  [data-tone='paper'] :focus-visible,
+  [data-tone='stone'] :focus-visible {
+    outline-color: var(--color-mocha);
+  }
